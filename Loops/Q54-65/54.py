@@ -1,0 +1,7 @@
+num = int(input("Enter num ="))
+
+for i in range(1,num+1):
+    print(i,end=" ")
+
+for i in range(10):
+    print(i,end=" ")

@@ -1,0 +1,1 @@
+   # print(stu2_list, end="\n")
